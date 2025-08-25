@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d4e9d1affafb9744c047b7922e25c4eb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d4e9d1affafb9744c047b7922e25c4eb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d4e9d1affafb9744c047b7922e25c4eb = L.map(
+                "map_d4e9d1affafb9744c047b7922e25c4eb",
+                {
+                    center: [51.509, -0.118],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_878e4c42cfe9df26551fe62182e426b2 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var marker_3775ed3f461b692780f89dede7740bda = L.marker(
+                [51.5043, -0.1044],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_7883a810e6fd32387110d1dbfc06893a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_3775ed3f461b692780f89dede7740bda.setIcon(icon_7883a810e6fd32387110d1dbfc06893a);
+        
+    
+            marker_3775ed3f461b692780f89dede7740bda.bindTooltip(
+                `<div>
+                     Hotel: Travelodge London Central Southwark
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0e08839ba183612a1a58a54ef91692f9 = L.marker(
+                [51.5079, -0.0877],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_618d5cdf5f14731d052ac8666b7977c2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_0e08839ba183612a1a58a54ef91692f9.setIcon(icon_618d5cdf5f14731d052ac8666b7977c2);
+        
+    
+            marker_0e08839ba183612a1a58a54ef91692f9.bindTooltip(
+                `<div>
+                     London Bridge
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_574b371613b533100f7c95b646b01138 = L.marker(
+                [51.5115, -0.0815],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_2450a7a04f2deff8073b6d11a2ed2864 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_574b371613b533100f7c95b646b01138.setIcon(icon_2450a7a04f2deff8073b6d11a2ed2864);
+        
+    
+            marker_574b371613b533100f7c95b646b01138.bindTooltip(
+                `<div>
+                     The Garden at 120
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b5d309020dc110cfe0a310c097175a30 = L.marker(
+                [51.5014, -0.1419],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_d49d15638949651dbaffe3f7ad91c163 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b5d309020dc110cfe0a310c097175a30.setIcon(icon_d49d15638949651dbaffe3f7ad91c163);
+        
+    
+            marker_b5d309020dc110cfe0a310c097175a30.bindTooltip(
+                `<div>
+                     Buckingham Palace
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d1b0de8040b9c5984b5de533aed51ea9 = L.marker(
+                [51.4959, -0.1396],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_86567ab203659fb16bbcc97df13503e5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d1b0de8040b9c5984b5de533aed51ea9.setIcon(icon_86567ab203659fb16bbcc97df13503e5);
+        
+    
+            marker_d1b0de8040b9c5984b5de533aed51ea9.bindTooltip(
+                `<div>
+                     Westminster Cathedral
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5c80ab6a8d3c14a7512b52b4ef16fdbf = L.marker(
+                [51.5007, -0.1246],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_3579190bddd161840adf4c74476cc709 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5c80ab6a8d3c14a7512b52b4ef16fdbf.setIcon(icon_3579190bddd161840adf4c74476cc709);
+        
+    
+            marker_5c80ab6a8d3c14a7512b52b4ef16fdbf.bindTooltip(
+                `<div>
+                     Big Ben
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4ffabb6641ae351f5b7da47951b61660 = L.marker(
+                [51.502, -0.1195],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_13ea3c91e0642ed328d01a5c4e895b9f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4ffabb6641ae351f5b7da47951b61660.setIcon(icon_13ea3c91e0642ed328d01a5c4e895b9f);
+        
+    
+            marker_4ffabb6641ae351f5b7da47951b61660.bindTooltip(
+                `<div>
+                     SEA LIFE London Aquarium
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_848f49a1574e02861a8d3ad3caabe06c = L.marker(
+                [51.5164, -0.1303],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_a45b9ae1552a906aebb44a1671a5e303 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_848f49a1574e02861a8d3ad3caabe06c.setIcon(icon_a45b9ae1552a906aebb44a1671a5e303);
+        
+    
+            marker_848f49a1574e02861a8d3ad3caabe06c.bindTooltip(
+                `<div>
+                     Outernet London
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5d0be0333f444772126cdc8099660053 = L.marker(
+                [51.5229, -0.1551],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_2f88ac36d2281a683049621b832778ce = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_5d0be0333f444772126cdc8099660053.setIcon(icon_2f88ac36d2281a683049621b832778ce);
+        
+    
+            marker_5d0be0333f444772126cdc8099660053.bindTooltip(
+                `<div>
+                     Madame Tussauds
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2175383571a0ebb6ee2a856ba53b33c6 = L.marker(
+                [51.4967, -0.1764],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_f47e226203ab712db015553e2e0d01f0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2175383571a0ebb6ee2a856ba53b33c6.setIcon(icon_f47e226203ab712db015553e2e0d01f0);
+        
+    
+            marker_2175383571a0ebb6ee2a856ba53b33c6.bindTooltip(
+                `<div>
+                     Natural History Museum
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_911973d0ada775d1608a087c242bf99f = L.marker(
+                [51.4966, -0.1722],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_59c3cb4125f8ebb0731558dff642e7cf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_911973d0ada775d1608a087c242bf99f.setIcon(icon_59c3cb4125f8ebb0731558dff642e7cf);
+        
+    
+            marker_911973d0ada775d1608a087c242bf99f.bindTooltip(
+                `<div>
+                     Victoria and Albert Museum
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2b82f4880fcab7e2f290fb26848d9ca9 = L.marker(
+                [51.4978, -0.1745],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_c8dd394839fc0f0663d3351c82ac0687 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2b82f4880fcab7e2f290fb26848d9ca9.setIcon(icon_c8dd394839fc0f0663d3351c82ac0687);
+        
+    
+            marker_2b82f4880fcab7e2f290fb26848d9ca9.bindTooltip(
+                `<div>
+                     Science Museum
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2a42eeee69be6db56dff9cfbb6d75c8b = L.marker(
+                [51.5341, -0.125],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_f50ac6563e1d67b2ed8c547c31f823f8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2a42eeee69be6db56dff9cfbb6d75c8b.setIcon(icon_f50ac6563e1d67b2ed8c547c31f823f8);
+        
+    
+            marker_2a42eeee69be6db56dff9cfbb6d75c8b.bindTooltip(
+                `<div>
+                     Minigolf by Craig & Karl
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_09f750bbcbdbb88a3eafa9efb34447c3 = L.marker(
+                [51.5073, -0.0187],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_f90932898a54230b0e95cdd0a52b16e8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_09f750bbcbdbb88a3eafa9efb34447c3.setIcon(icon_f90932898a54230b0e95cdd0a52b16e8);
+        
+    
+            marker_09f750bbcbdbb88a3eafa9efb34447c3.bindTooltip(
+                `<div>
+                     Crossrail Place Roof Garden
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_02ce79b591095dfd35f82eca7548f26a = L.marker(
+                [51.503, -0.2098],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_d0fa4608766d25c0b2d248de0e00d5d2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_02ce79b591095dfd35f82eca7548f26a.setIcon(icon_d0fa4608766d25c0b2d248de0e00d5d2);
+        
+    
+            marker_02ce79b591095dfd35f82eca7548f26a.bindTooltip(
+                `<div>
+                     Kyoto Garden (Holland Park)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3094bcd3b16e86b6e0f4b5fe5435c69b = L.marker(
+                [51.5112, -0.3755],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_c6292b19cab64a6cf6774b775eea31ab = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_3094bcd3b16e86b6e0f4b5fe5435c69b.setIcon(icon_c6292b19cab64a6cf6774b775eea31ab);
+        
+    
+            marker_3094bcd3b16e86b6e0f4b5fe5435c69b.bindTooltip(
+                `<div>
+                     Saravana Bhavan Southall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_53abf009945030b1e37df84359c630f6 = L.marker(
+                [51.5107, -0.0839],
+                {}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            var icon_f71eb0f0dd3c7dc214bc2088494a8ae8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_53abf009945030b1e37df84359c630f6.setIcon(icon_f71eb0f0dd3c7dc214bc2088494a8ae8);
+        
+    
+            marker_53abf009945030b1e37df84359c630f6.bindTooltip(
+                `<div>
+                     St Dunstan in the East Church Garden
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_afa9206b11350812bd7bd0b0f8fbcba0 = L.polyline(
+                [[51.5079, -0.0877], [51.5115, -0.0815], [51.5107, -0.0839], [51.5014, -0.1419], [51.4959, -0.1396], [51.502, -0.1195], [51.5007, -0.1246], [51.5164, -0.1303]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            poly_line_afa9206b11350812bd7bd0b0f8fbcba0.bindTooltip(
+                `<div>
+                     Day 1 Route
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_54011ee531dc04fa1fb08e35d1542755 = L.polyline(
+                [[51.5229, -0.1551], [51.4967, -0.1764], [51.4966, -0.1722], [51.4978, -0.1745], [51.5341, -0.125], [51.5073, -0.0187], [51.503, -0.2098], [51.5112, -0.3755]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d4e9d1affafb9744c047b7922e25c4eb);
+        
+    
+            poly_line_54011ee531dc04fa1fb08e35d1542755.bindTooltip(
+                `<div>
+                     Day 2 Route
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
